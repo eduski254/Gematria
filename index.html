@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gematria Calculator</title>
+  <meta name="description" content="A sleek, interactive gematria calculator supporting multiple English and Hebrew ciphers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="hero">
+      <div class="badge">✦ Gematria</div>
+      <h1>Gematria Calculator</h1>
+      <p class="subtitle">Type a word or phrase and watch its numerical value unfold across multiple ciphers in real time.</p>
+    </header>
+
+    <section class="input-card">
+      <label class="field">
+        <span class="field-label">Your word or phrase</span>
+        <input
+          id="phrase"
+          type="text"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="Try typing something…"
+          aria-label="Word or phrase to calculate"
+        />
+      </label>
+
+      <div class="quick-row">
+        <span class="quick-label">Examples</span>
+        <div class="chips" id="examples"></div>
+      </div>
+    </section>
+
+    <section class="cipher-grid" id="cipherGrid" aria-live="polite"></section>
+
+    <section class="breakdown-card">
+      <div class="breakdown-head">
+        <h2>Letter breakdown</h2>
+        <div class="cipher-switch" id="cipherSwitch" role="tablist" aria-label="Choose cipher for breakdown"></div>
+      </div>
+      <div class="breakdown" id="breakdown">
+        <p class="empty-hint">Start typing above to see how each letter contributes.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Built for curiosity, not prophecy. <span class="dot">•</span> All calculation happens locally in your browser.</p>
+    </footer>
+  </main>
+
+  <script src="gematria.js"></script>
+</body>
+</html>
